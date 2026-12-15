@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لوحة إدارة المنيو — السلطان السوري</title>
+<meta name="theme-color" content="#590304">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="assets/img/favicon-64.png" sizes="64x64">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- تسجيل الدخول -->
+<div id="loginView" class="login-wrap">
+  <div class="login-card">
+    <img src="assets/img/logo.png" alt="السلطان السوري">
+    <h1>لوحة إدارة المنيو</h1>
+    <p>السلطان السوري — نسخة تجريبية</p>
+    <form id="loginForm">
+      <input type="password" class="field" id="passInput" placeholder="كلمة السر" autocomplete="current-password" required>
+      <p class="login-err" id="loginErr" hidden>كلمة السر غير صحيحة</p>
+      <button type="submit" class="btn btn--solid btn--wide" style="margin-top:12px">دخول</button>
+    </form>
+    <p class="hint" style="margin-top:14px">نسخة تجريبية: كلمة السر <b style="direction:ltr;display:inline-block">soltan2026</b></p>
+    <p class="hint"><a href="index.html" style="color:#590304">← رجوع للمنيو</a></p>
+  </div>
+</div>
+
+<!-- اللوحة -->
+<div id="adminView" hidden>
+  <header class="app-header admin-header">
+    <div class="app-header__top">
+      <div class="brand">
+        <img class="brand__logo" src="assets/img/logo.png" alt="السلطان السوري" width="40" height="60">
+        <div class="brand__text">
+          <h1 class="brand__name">إدارة المنيو</h1>
+          <p class="brand__tag">السلطان السوري</p>
+        </div>
+      </div>
+      <button type="button" class="branch-btn" id="logoutBtn" style="background:rgba(255,233,210,.14);border-color:rgba(255,233,210,.3);color:#FFE9D2">خروج</button>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <div class="admin-note">
+      <b>دي نسخة تجريبية (Demo).</b> كل التعديلات بتتحفظ على الجهاز ده بس (localStorage) — يعني اللي بيعدّل من موبايله مش هيظهر على موبايل تاني.
+      الخطوة الجاية: ربط قاعدة بيانات مشتركة (Supabase/Firebase) عشان المطعم يعدّل من مكان واحد والزباين يشوفوا فورًا.
+    </div>
+
+    <div class="admin-toolbar">
+      <button type="button" class="btn btn--solid" id="addCatBtn">+ قسم جديد</button>
+      <button type="button" class="btn btn--outline" id="exportBtn">تصدير JSON</button>
+      <button type="button" class="btn btn--outline" id="openCustomer">معاينة المنيو</button>
+      <button type="button" class="btn btn--danger" id="resetBtn">استرجاع المنيو الأصلي</button>
+    </div>
+
+    <div id="adminList"></div>
+  </main>
+</div>
+
+<!-- مودال التعديل -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="modal__card">
+    <h2 class="modal__title" id="modalTitle">تعديل الصنف</h2>
+    <div id="modalBody"></div>
+    <div class="modal__actions">
+      <button type="button" class="btn btn--outline" data-close>إلغاء</button>
+      <button type="button" class="btn btn--solid" id="modalSave">حفظ</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" hidden></div>
+
+<script src="menu-data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "السلطان السوري — المنيو",
+  "short_name": "السلطان السوري",
+  "description": "منيو مطعم السلطان السوري: شاورما، مشاوي، كريب وبوكسات. اطلب على واتساب.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF9F3",
+  "theme_color": "#FB8902",
+  "categories": ["food", "shopping"],
+  "icons": [
+    { "src": "assets/img/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/img/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "المنيو", "url": "./", "icons": [{ "src": "assets/img/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
