@@ -1,5 +1,5 @@
 /* Service worker — السلطان السوري */
-const VERSION = "soltan-v1";
+const VERSION = "soltan-v2";
 const CORE = [
   "./",
   "./index.html",
@@ -17,6 +17,11 @@ const CORE = [
   "./assets/img/favicon-64.png",
   "./assets/img/hero-platter.jpg",
   "./assets/img/cat-fried.jpg",
+  "./assets/img/dishes/dish-akil.webp",
+  "./assets/img/dishes/dish-grill.webp",
+  "./assets/img/dishes/dish-joker.webp",
+  "./assets/img/dishes/dish-kcrispy.webp",
+  "./assets/img/dishes/dish-shawarma-box.webp",
   "./assets/fonts/cairo-arabic.woff2",
   "./assets/fonts/cairo-latin.woff2"
 ];

@@ -254,7 +254,7 @@
     const card = el("article", "card" + (item.soldOut ? " card--out" : ""));
     card.dataset.id = item.id;
     const thumb = item.img
-      ? '<img src="' + esc(item.img) + '" alt="" loading="lazy" width="78" height="78">'
+      ? '<img src="' + esc(item.img) + '" alt="" loading="lazy" width="88" height="88">'
       : '<svg class="card__icon" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
           '<path d="M7 2.5v9M4.2 2.5v4.2a2.8 2.8 0 0 0 5.6 0V2.5M7 11.5V21.5"/>' +
           '<path d="M16.5 21.5v-7.2c-1.6-.4-2.6-1.9-2.6-3.9 0-2.7 1.1-5 2.6-7.9v19.1z"/>' +
